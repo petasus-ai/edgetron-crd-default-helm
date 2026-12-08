@@ -92,14 +92,14 @@ apiVersion: kubevirt.io/v1
 kind: ClusterMetadata
 metadata:
   labels:
-    addons.petasus.io/nvidia-gpu-operator: "580.178.04"
-  name: nvidia-gpu-operator-580.178.04
+    addons.petasus.io/nvidia-gpu-operator: "580.196.11"
+  name: nvidia-gpu-operator-580.196.11
 spec:
   compatibility:
     - ubuntu-2404
     - rocky-9
   description: >-
-    NVIDIA GPU Operator (driver 580.178.04) with the DRA Driver for NVIDIA GPUs. GPUs are
+    NVIDIA GPU Operator (driver 580.196.11) with the DRA Driver for NVIDIA GPUs. GPUs are
     allocated through Dynamic Resource Allocation: a pod requests one with nvidia.com/gpu,
     as with the device plugin, or with a ResourceClaim, which can also pin the GPU and its
     fabric NIC to the same PCIe root. The device plugin is not installed, so the nodes
@@ -107,21 +107,21 @@ spec:
   name: nvidia-gpu-operator
   type: addon
   vendor: NVIDIA
-  version: "580.178.04"
+  version: "580.196.11"
 
 ---
 apiVersion: kubevirt.io/v1
 kind: ClusterMetadata
 metadata:
   labels:
-    addons.petasus.io/nvidia-gpu-operator: "595.91.07"
-  name: nvidia-gpu-operator-595.91.07
+    addons.petasus.io/nvidia-gpu-operator: "595.112.13"
+  name: nvidia-gpu-operator-595.112.13
 spec:
   compatibility:
     - ubuntu-2404
     - rocky-9
   description: >-
-    NVIDIA GPU Operator (driver 595.91.07) with the DRA Driver for NVIDIA GPUs. GPUs are
+    NVIDIA GPU Operator (driver 595.112.13) with the DRA Driver for NVIDIA GPUs. GPUs are
     allocated through Dynamic Resource Allocation: a pod requests one with nvidia.com/gpu,
     as with the device plugin, or with a ResourceClaim, which can also pin the GPU and its
     fabric NIC to the same PCIe root. The device plugin is not installed, so the nodes
@@ -129,29 +129,8 @@ spec:
   name: nvidia-gpu-operator
   type: addon
   vendor: NVIDIA
-  version: "595.91.07"
+  version: "595.112.13"
 
----
-apiVersion: kubevirt.io/v1
-kind: ClusterMetadata
-metadata:
-  labels:
-    addons.petasus.io/nvidia-gpu-operator: "610.57.04"
-  name: nvidia-gpu-operator-610.57.04
-spec:
-  compatibility:
-    - ubuntu-2404
-    - rocky-9
-  description: >-
-    NVIDIA GPU Operator (driver 610.57.04) with the DRA Driver for NVIDIA GPUs. GPUs are
-    allocated through Dynamic Resource Allocation: a pod requests one with nvidia.com/gpu,
-    as with the device plugin, or with a ResourceClaim, which can also pin the GPU and its
-    fabric NIC to the same PCIe root. The device plugin is not installed, so the nodes
-    report no nvidia.com/gpu capacity. Requires Kubernetes 1.36 or later.
-  name: nvidia-gpu-operator
-  type: addon
-  vendor: NVIDIA
-  version: "610.57.04"
 ---
 apiVersion: kubevirt.io/v1
 kind: ClusterMetadata
